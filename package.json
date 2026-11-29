@@ -9,13 +9,13 @@
   "author": {
     "name": "dsh-qiniu-sync contributors"
   },
-  "homepage": "https://github.com/your-account/dsh-qiniu-sync#readme",
+  "homepage": "https://github.com/zhang-hao-me/dsh-qiniu-sync#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-account/dsh-qiniu-sync.git"
+    "url": "git+https://github.com/zhang-hao-me/dsh-qiniu-sync.git"
   },
   "bugs": {
-    "url": "https://github.com/your-account/dsh-qiniu-sync/issues"
+    "url": "https://github.com/zhang-hao-me/dsh-qiniu-sync/issues"
   },
   "keywords": [
     "dsh-plugin",
