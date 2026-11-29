@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Qiniu Cloud Sync">
+  <defs>
+    <linearGradient id="qiniuSyncBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#qiniuSyncBg)"/>
+  <path d="M22.5 46.5h20.2a7.8 7.8 0 0 0 1.1-15.5 11.6 11.6 0 0 0-22.4-1.4 8.7 8.7 0 0 0 1.1 16.9Z" fill="#ffffff" fill-opacity="0.97"/>
+  <path d="M32 29.2 26.4 35a1.7 1.7 0 0 0 1.2 2.9h2.7v4.4a1.7 1.7 0 0 0 1.7 1.7h4a1.7 1.7 0 0 0 1.7-1.7v-4.4h2.7a1.7 1.7 0 0 0 1.2-2.9L32 29.2Z" fill="#0b3b8c"/>
+</svg>

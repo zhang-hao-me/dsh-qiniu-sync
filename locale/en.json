@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qiniu cloud sync",
+    "description": "Back up and sync sessions, skills, agent presets, the plugin inventory and workspace output files to Qiniu Kodo over the S3 protocol, with path mapping between machines.",
+    "detail": "docs/DETAIL.md"
+  }
+}

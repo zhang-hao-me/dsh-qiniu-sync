@@ -1,0 +1,11 @@
+# Register the Qiniu Cloud Sync row.
+#
+# The row's config stays empty on purpose: the endpoint, bucket, prefix, content
+# selection and schedule live in the plugin's own preferences document under
+# storages/qiniu-sync/, which the Settings page writes. A profile patch is not
+# where a per-device choice belongs — the second device needs a different value,
+# and it must be editable without touching a YAML file.
+- insert:
+    - id: dsh-qiniu-sync
+      name: dsh-qiniu-sync
+      config: {}

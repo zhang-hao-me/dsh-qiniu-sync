@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "七牛云同步",
+    "description": "把本机的会话记录、Skills、Agent 预设、插件清单与工作区产出文件，通过七牛云 Kodo（S3 协议）备份与同步；支持跨机路径映射，换机器后一键拉取即可接着用。",
+    "detail": "docs/DETAIL.md"
+  }
+}

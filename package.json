@@ -1,0 +1,68 @@
+{
+  "name": "dsh-qiniu-sync",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Sync DeepSeek Harness sessions, skills, presets and workspace output files to Qiniu Kodo over the S3 protocol, with per-machine path mapping.",
+  "main": "index.js",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "author": {
+    "name": "dsh-qiniu-sync contributors"
+  },
+  "homepage": "https://github.com/your-account/dsh-qiniu-sync#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-account/dsh-qiniu-sync.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-account/dsh-qiniu-sync/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "sync",
+    "qiniu",
+    "kodo",
+    "s3",
+    "sessions",
+    "skills",
+    "cross-device"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/**/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/drive.mjs && node test/client-smoke.mjs && node test/tool-output.mjs",
+    "check": "node --check index.js && node --check client.js && node --check lib/s3.js && node --check lib/vault.js && node --check lib/engine.js && node --check lib/paths.js && node --check lib/util.js",
+    "publish:dry": "node scripts/publish-github.mjs --dry-run",
+    "publish:repo": "node scripts/publish-github.mjs",
+    "pack": "npm pack --pack-destination dist"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
